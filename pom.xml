@@ -75,7 +75,7 @@
     <dediren.launcher.jvmArgs>-XX:TieredStopAtLevel=1 -XX:+UseSerialGC -Djava.awt.headless=true -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dfile.encoding=UTF-8 -XX:-UseBASE64Intrinsics</dediren.launcher.jvmArgs>
     <archunit.version>1.5.1</archunit.version>
     <assertj.version>3.27.7</assertj.version>
-    <eclipse-elk.version>0.12.1</eclipse-elk.version>
+    <eclipse-elk.version>0.12.2</eclipse-elk.version>
     <error-prone-annotations.version>2.53.0</error-prone-annotations.version>
     <guava.version>33.8.0-jre</guava.version>
     <jackson.version>3.3.0</jackson.version>
@@ -83,7 +83,7 @@
          design; contracts compiles against it directly, so it is declared and pinned. -->
     <jackson-annotations.version>2.23</jackson-annotations.version>
     <!-- EMF: elk-layout compiles against EMF's common types via the ELK graph model. -->
-    <emf.version>2.46.0</emf.version>
+    <emf.version>2.47.0</emf.version>
     <jazzer.version>0.30.0</jazzer.version>
     <json-schema-validator.version>3.0.9</json-schema-validator.version>
     <junit.version>6.1.3</junit.version>
@@ -106,7 +106,7 @@
     <cyclonedx-maven-plugin.version>2.9.3</cyclonedx-maven-plugin.version>
     <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
     <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
-    <license-maven-plugin.version>2.9.0</license-maven-plugin.version>
+    <license-maven-plugin.version>2.10.0</license-maven-plugin.version>
     <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
@@ -115,7 +115,7 @@
     <pitest-maven-plugin.version>1.30.2</pitest-maven-plugin.version>
     <pitest-junit5-plugin.version>1.2.3</pitest-junit5-plugin.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
   </properties>
 
